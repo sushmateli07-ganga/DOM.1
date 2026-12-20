@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<select id="option">
+    <option value="">Select option</option>
+    <option value="BA">BA</option>
+    <option value="B.Com">B.Com</option>
+    <option value="B.Sc">B.Sc</option>
+     <option value="B.Sc">BBA</option>
+      <option value="BCA">BCA</option>
+
+</select>
+<p id="result"></p>
+<script>
+    document.getElementById("option").addEventListener("change",function(){
+        document.getElementById("result").innerHTML="selected cource :" + this.value
+    })
+</script>
+</body>
+</html>
